@@ -351,5 +351,24 @@ document.querySelectorAll('[role="button"][data-modal]').forEach(function(a){
 </script>
 
 <script>document.getElementById('yr').textContent=new Date().getFullYear();</script>
+  !-- Close the mobile menu when a menu link is clicked -->
+<script>
+(function () {
+  var toggle = document.getElementById('nav-toggle');
+  if (!toggle) return;
+ 
+  // Uncheck the checkbox (closes the menu) when any menu link is clicked
+  document.querySelectorAll('.menu a').forEach(function (link) {
+    link.addEventListener('click', function () {
+      toggle.checked = false;
+    });
+  });
+ 
+  // OPTIONAL: also close the menu when the Escape key is pressed
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') toggle.checked = false;
+  });
+})();
+</script>
 </body>
 </html>
