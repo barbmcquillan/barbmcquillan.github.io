@@ -258,3 +258,10 @@ h2{font-size:clamp(1.7rem,3.5vw,2.3rem)}
 
 /* Accessibility Fixes */
 .hero .eyebrow,.cs-hero .eyebrow{color:var(--ivory)!important}
+
+/* Space between stacked hero buttons on small screens */
+@media (max-width: 540px) {
+  .hero .btn {
+    margin-bottom: 0.75rem;
+  }
+}
